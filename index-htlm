@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description concise de mon site pour le référencement">
+    
+    <!-- Sécurité : Empêche le clic-jacking et définit une politique de base -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    
+    <title>Mon Site GitHub | Bienvenue</title>
+    
+    <style>
+        :root {
+            --primary-color: #2ea44f;
+            --text-color: #24292e;
+            --bg-color: #f6f8fa;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            background: #24292e;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        main {
+            flex: 1;
+            padding: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+            border-top: 1px solid #e1e4e8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mon Nouveau Site</h1>
+    </header>
+
+    <main>
+        <article>
+            <h2>Bonjour depuis Android !</h2>
+            <p>Ce site a été déployé via <strong>GitHub Pages</strong>. C'est une méthode rapide, gratuite et sécurisée pour héberger du contenu statique.</p>
+            
+            <!-- Sécurité : rel="noopener" est crucial pour les liens externes -->
+            <a href="https://github.com" class="btn" target="_blank" rel="noopener noreferrer">
+                Voir mon profil GitHub
+            </a>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 - Créé avec passion sur mobile</p>
+    </footer>
+
+</body>
+</html>
